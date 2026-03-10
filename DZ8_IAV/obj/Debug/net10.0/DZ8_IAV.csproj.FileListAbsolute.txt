@@ -1,0 +1,14 @@
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\bin\Debug\net10.0\DZ8_IAV.exe
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\bin\Debug\net10.0\DZ8_IAV.deps.json
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\bin\Debug\net10.0\DZ8_IAV.runtimeconfig.json
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\bin\Debug\net10.0\DZ8_IAV.dll
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\bin\Debug\net10.0\DZ8_IAV.pdb
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\obj\Debug\net10.0\DZ8_IAV.GeneratedMSBuildEditorConfig.editorconfig
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\obj\Debug\net10.0\DZ8_IAV.AssemblyInfoInputs.cache
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\obj\Debug\net10.0\DZ8_IAV.AssemblyInfo.cs
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\obj\Debug\net10.0\DZ8_IAV.csproj.CoreCompileInputs.cache
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\obj\Debug\net10.0\DZ8_IAV.dll
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\obj\Debug\net10.0\refint\DZ8_IAV.dll
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\obj\Debug\net10.0\DZ8_IAV.pdb
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\obj\Debug\net10.0\DZ8_IAV.genruntimeconfig.cache
+C:\programs\GIT\OTUS_C#_PROF_MY\DZ8\DZ8_IAV\DZ8_IAV\obj\Debug\net10.0\ref\DZ8_IAV.dll
